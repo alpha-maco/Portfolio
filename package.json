@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "prebuild": "node scripts/prepare-elastic-images.cjs"
+    "prebuild": "node scripts/prepare-elastic-images.cjs",
+    "predev": "node scripts/prepare-elastic-images.cjs"
   },
   "dependencies": {
     "next": "^16.0.0",
@@ -20,5 +21,10 @@
     "@types/react-dom": "^19.0.0",
     "tailwindcss": "^4.1.0",
     "@tailwindcss/postcss": "^4.1.0"
-  }
+  },
+  "engines": {
+    "node": "22.x",
+    "npm": "10.x"
+  },
+  "packageManager": "npm@10.9.9"
 }
