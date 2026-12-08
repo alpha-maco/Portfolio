@@ -64,8 +64,8 @@ the recovered deployment did not contain a lock file.
 
 ## GitHub and Vercel synchronization
 
-- Private repository: https://github.com/alpha-maco/mok-portfolio
-- Production branch: `codex/initial-import`.
+- Repository: https://github.com/alpha-maco/Portfolio (public)
+- Production branch: `main`. Local work branch: `codex/initial-import` tracks `origin/main`.
 - This repository is connected to the existing Vercel `mok-portfolio` project.
 - Vercel installs dependencies with `npm ci` from `vercel.json`.
 - Pushes to the production branch trigger production builds; use a separate branch
