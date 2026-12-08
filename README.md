@@ -61,3 +61,12 @@ and four generated PNGs.
 Later setup commits add runtime declarations, dependency locking, and local development
 instructions. Source identity does not imply an identical historical dependency tree:
 the recovered deployment did not contain a lock file.
+
+## GitHub and Vercel synchronization
+
+- Private repository: https://github.com/alpha-maco/mok-portfolio
+- Production branch: `codex/initial-import`.
+- This repository is connected to the existing Vercel `mok-portfolio` project.
+- Vercel installs dependencies with `npm ci` from `vercel.json`.
+- Pushes to the production branch trigger production builds; use a separate branch
+  for preview changes. Verify the deployed commit SHA before considering a release synchronized.
