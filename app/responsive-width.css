@@ -1,0 +1,3 @@
+/* Shared responsive content width across home and detail pages. */
+.shell{width:min(1400px,calc(100% - 48px))}
+@media(max-width:750px){.shell{width:calc(100% - 32px)}}

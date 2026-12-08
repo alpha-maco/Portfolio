@@ -1,0 +1,33 @@
+/* Home-only navigation: keep confirmed 880px content and 1400px shell. */
+.portfolio{--project-card-width:880px;--portfolio-header-height:73px;--portfolio-anchor-offset:2px}
+.portfolio-sections{min-width:0;width:100%;max-width:var(--project-card-width)}
+.portfolio .project-grid:has(> .project-card:only-child){grid-template-columns:minmax(0,1fr);width:min(100%,var(--project-card-width))}
+.portfolio .project-grid>.project-card{min-width:0}
+.portfolio .section-heading{display:block;position:relative}
+.portfolio .section-heading>div{width:min(100%,var(--project-card-width));min-width:0}
+.portfolio .section-heading h2{overflow-wrap:normal;word-break:normal}
+.portfolio .section{scroll-margin-top:var(--portfolio-anchor-offset)}
+.project-bookmarks{position:sticky;top:calc(var(--portfolio-header-height) + 24px);align-self:start;z-index:5;min-width:0;color:var(--muted)}
+.bookmark-heading{font-size:11px;font-weight:700;letter-spacing:.16em;color:var(--blue);margin:0 0 14px}
+.bookmark-list{display:flex;flex-direction:column;gap:4px}
+.bookmark-link{display:flex;align-items:center;gap:10px;padding:10px 14px;border-left:2px solid transparent;border-radius:0 6px 6px 0;font-size:13px;font-weight:500;color:var(--muted);line-height:1.45;transition:background .15s,color .15s,border-color .15s;min-width:0;text-decoration:none}
+.bookmark-number,.bookmark-lab{font-size:11px;font-variant-numeric:tabular-nums;flex:0 0 19px;color:inherit;opacity:.8}
+.bookmark-link:hover{color:var(--blue);background:#f4e9ed}
+.bookmark-link.is-active{color:var(--blue);background:#f4e9ed;border-left-color:var(--blue);font-weight:700}
+.bookmark-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(min-width:1240px){
+ .portfolio{display:grid;grid-template-columns:minmax(0,var(--project-card-width)) minmax(200px,260px);column-gap:32px;justify-content:space-between;align-items:start}
+ .portfolio-sections{grid-column:1;grid-row:1}
+ .project-bookmarks{grid-column:2;grid-row:1;padding:5px 0 0 18px;border-left:1px solid var(--line)}
+ .bookmark-list{max-height:calc(100dvh - var(--portfolio-header-height) - 84px);overflow:auto}
+}
+@media(max-width:1239px){
+ .portfolio{--portfolio-anchor-offset:64px}
+ .project-bookmarks{top:var(--portfolio-header-height);margin:0 0 24px;padding:8px 0 9px;background:var(--bg);border-bottom:1px solid var(--line)}
+ .bookmark-heading{display:none}
+ .bookmark-list{flex-direction:row;gap:5px;overflow-x:auto;overscroll-behavior-inline:contain;scrollbar-width:thin;padding:2px 1px}
+ .bookmark-link{flex:0 0 auto;white-space:nowrap;gap:6px;border-left:0;border-bottom:2px solid transparent;border-radius:6px 6px 0 0;padding:9px 12px;font-size:12px}
+ .bookmark-link.is-active{border-bottom-color:var(--blue)}
+ .bookmark-number,.bookmark-lab{flex:0 0 auto}
+}
+@media(prefers-reduced-motion:reduce){.bookmark-link{transition:none}}

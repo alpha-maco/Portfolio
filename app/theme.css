@@ -1,0 +1,37 @@
+/* Burgundy theme — shared palette, no layout changes. */
+:root{--navy:#40131f;--blue:#9e3048;--ink:#342128;--muted:#6e6065;--line:#eadde1;--bg:#faf7f8}
+.site-header{background:#40131f;border-bottom-color:#ffffff24}
+.brand-sub{color:#f0c9d0}
+.nav nav{color:#efdbe0}
+.hero,.detail-hero{background:radial-gradient(ellipse at 86% 25%,#8c354b 0,transparent 58%),linear-gradient(125deg,#40131f,#581c2d)}
+.eyebrow{color:#f3b3bf}.eyebrow.dark{color:#9e3048}
+.dot{background:#f2a3b4}
+.hero h1 em{color:#f6b9c7}
+.hero-kicker{color:#f5d0d9}
+.hero-copy{color:#f2e1e5}
+.hero-aside{border-color:#f5bacb45;background:#ffffff09}
+.hero-aside>div>span{color:#f2b2c0}
+.hero-aside p:not(.eyebrow){color:#edc5cf}
+.button{background:#fff5f7;color:#40131f}
+.outline-button{border-color:#f1bbca80}
+.project-card:hover{box-shadow:0 12px 28px #40131f18}
+.card-art{background:#f6e7eb;color:#562331}
+.flow-step{border-color:#dbc0ca}
+.flow-step:not(:last-child):after{color:#a4596e}
+.step-index{color:#9e3048}
+.art-note{color:#795761}
+.card-art.teal .flow-step{border-color:#b8d8d4}
+.card-art.teal .flow-step:not(:last-child):after{color:#40837e}
+.card-art.teal .step-index{color:#246b67}
+.card-art.teal .art-note{color:#4b726f}
+.card-body .subtitle{color:#865668}
+.tags span{background:#f5e9ee;color:#84374c}
+.tags.light span{background:#ffffff1a;color:#fae4eb}
+.note{background:#f4e9ed}
+.back{color:#f4d7df}
+.responsibilities article{background:#fbf6f8}
+.footer-inner{color:#efd1da}
+.scroll-progress-track{background:#ffffff22}
+.scroll-progress-fill{background:linear-gradient(90deg,#c84965,#ffbdc9)}
+.scroll-top{background:#40131f;border-color:#bb7b8c;box-shadow:0 4px 16px #40131f2b}
+.scroll-top:hover{background:#9e3048}
